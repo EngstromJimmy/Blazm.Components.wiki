@@ -11,7 +11,7 @@ Blazor + Azm == Blazm and it will make you site blazm (blossom).
 I know.. I like puns.
 
 
-![Blazm](Blazm.gif)
+![Blazm](https://github.com/EngstromJimmy/Blazm.Components/blob/master/Blazm.gif)
 
 ##  Components
 
@@ -300,7 +300,7 @@ ShowAdvancedFilter is note currently styled in the best possible way.
 ```Html
  <GridColumn CanFilter="true"  .... />
 ```
-![Blazm](BlazmFilter.gif)
+![Blazm](https://github.com/EngstromJimmy/Blazm.Components/blob/master/BlazmFilter.gif)
 
 ### Disable Virtualize
 
